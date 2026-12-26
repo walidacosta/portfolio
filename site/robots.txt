@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://abdulrahman-wali.pages.dev/sitemap.xml
