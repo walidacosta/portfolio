@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Retail Sales Performance | Abdulrahman Wali</title>
+<meta name="description" content="An end-to-end Power BI report for a fictional retailer: a documented cleaning log, a star-schema model and three report pages built on synthetic data.">
+<link rel="canonical" href="https://abdulrahman-wali.pages.dev/work/retail-sales">
+<link rel="alternate" hreflang="en" href="https://abdulrahman-wali.pages.dev/work/retail-sales">
+<link rel="alternate" hreflang="ar" href="https://abdulrahman-wali.pages.dev/ar/work/retail-sales">
+<link rel="alternate" hreflang="x-default" href="https://abdulrahman-wali.pages.dev/work/retail-sales">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Retail Sales Performance | Abdulrahman Wali">
+<meta property="og:description" content="An end-to-end Power BI report for a fictional retailer: a documented cleaning log, a star-schema model and three report pages built on synthetic data.">
+<meta property="og:url" content="https://abdulrahman-wali.pages.dev/work/retail-sales">
+<meta property="og:image" content="https://abdulrahman-wali.pages.dev/assets/img/og-en.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#14213D">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/ibm-plex-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/site.css">
+<script src="../assets/js/theme-init.js"></script>
+<script defer src="../assets/js/site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><nav class="wrap nav" aria-label="Main">
+<a class="brand" href="../index.html"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="var(--ink)"/><path d="M14 44 26 20l12 24" fill="none" stroke="var(--paper)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M34 32l6 8 10-16" fill="none" stroke="var(--pass)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Abdulrahman Wali</span></a>
+<div class="navlinks" id="navlinks"><a href="../index.html#work">Work</a><a href="../index.html#services">Services</a><a href="../index.html#experience">Experience</a><a href="../index.html#contact">Contact</a></div>
+<div class="tools">
+<a class="ctl" href="../ar/work/retail-sales.html" lang="ar" hreflang="ar">العربية</a>
+<button class="ctl" id="theme" type="button" aria-label="Switch light or dark theme" aria-pressed="false"><svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+<button class="ctl menu-btn" id="menu" type="button" aria-controls="navlinks" aria-expanded="false" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+</div></nav></header>
+<main id="main">
+<div class="wrap cs-head">
+<a class="back" href="../index.html#work">All case studies</a>
+<p class="cs-kind">Personal project · Power BI</p>
+<h1>Retail Sales Performance</h1>
+<p class="summary">An end-to-end Power BI report for a fictional retailer: a documented cleaning log, a star-schema model and three report pages built on synthetic data.</p>
+<dl class="facts"><div><dt>Role</dt><dd>Analyst and report developer</dd></div><div><dt>Context</dt><dd>Portfolio project with synthetic data</dd></div><div><dt>Year</dt><dd>2026</dd></div><div><dt>Tools</dt><dd>Power BI, Power Query, DAX</dd></div></dl>
+</div>
+<div class="wrap cs-body"><h2>The question</h2><div class="prose"><p>A fictional retailer wants one trustworthy view of revenue, profit, customers and delivery — and wants to know how much the raw export had to be cleaned before those numbers could be trusted.</p></div></div>
+<div class="wrap cs-body"><h2>Approach</h2><div class="prose"><ol class="steps"><li><span><b>Profile the raw export</b>14,282 order lines loaded from CSV, with problems added on purpose to mirror a real export.</span></li><li><span><b>Clean in Power Query and log every step</b>96 exact duplicates removed, 1,204 region labels standardised, 286 missing channels set to “Unknown”, and 48 rows with missing, zero or negative quantity removed — 14,138 clean rows reach the model.</span></li><li><span><b>Model as a star schema</b>An Orders fact table linked to Products, Customers and Calendar dimensions.</span></li><li><span><b>Write the measures in DAX</b>Revenue, gross profit, gross margin %, orders, average order value, revenue prior year and YoY, return rate and on-time delivery %.</span></li><li><span><b>Design three pages</b>Executive summary, sales analysis and a data-quality page that shows the cleaning log to the reader.</span></li></ol></div></div>
+<div class="wrap cs-body"><h2>The report</h2><div class="prose"><figure><div class="frame"><img src="../assets/img/retail-executive.webp" width="1452" height="804" loading="lazy" alt="Executive summary page with revenue, gross profit, margin, orders, average order value and year-on-year growth, a monthly revenue trend and revenue by region, category and channel"></div><figcaption>Executive summary page.</figcaption></figure><figure><div class="frame"><img src="../assets/img/retail-sales.webp" width="1452" height="804" loading="lazy" alt="Sales analysis page with units sold, active customers, return rate, average ship days, on-time delivery, monthly orders and a category detail table"></div><figcaption>Sales analysis page.</figcaption></figure><figure><div class="frame"><img src="../assets/img/retail-quality.webp" width="1452" height="804" loading="lazy" alt="Data quality page showing the Power Query cleaning log and the number of rows affected by each cleaning step"></div><figcaption>Data quality page: the cleaning log is part of the report, not hidden in the model.</figcaption></figure></div></div>
+<div class="wrap cs-body"><h2>Results on synthetic data</h2><div class="prose"><div class="kpis"><div><strong>$3,184,992</strong><span>revenue, 2024–2025</span></div><div><strong>32.5%</strong><span>gross margin</span></div><div><strong>8,490</strong><span>orders</span></div><div><strong>+11.5%</strong><span>revenue growth 2025 vs 2024</span></div><div><strong>88.6%</strong><span>delivered on time</span></div></div><div class="callout"><p>All company, customer and sales data are synthetic, generated for this portfolio piece. The figures show how the report works; they are not results for a real client.</p></div></div></div>
+
+<nav class="wrap next" aria-label="Next case study"><a href="../index.html#work">All case studies</a><a href="data-quality.html">Next case study: Data Management &amp; Quality</a></nav>
+</main>
+<footer class="wrap footer"><span>© 2026 Abdulrahman Wali</span><span>Built as a plain static site. No tracking.</span></footer>
+</body>
+</html>
